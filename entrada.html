@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Te Amo Deysi</title>
+  <link rel="stylesheet" href="estilos.css" />
+</head>
+<body>
+  <div class="ambient"></div>
+  <div class="stars" id="stars" aria-hidden="true"></div>
+  <div class="sparkles" id="sparkles" aria-hidden="true"></div>
+  <div class="hearts" id="hearts" aria-hidden="true"></div>
+  <div class="petals" id="petals" aria-hidden="true"></div>
+
+  <audio id="bgMusic" loop>
+    <source src="romantica.mp3" type="audio/mpeg" />
+  </audio>
+
+  <main class="page">
+    <div class="shell">
+      <section class="card hero-card">
+        <p class="badge">✨ Página premium romántica ✨</p>
+
+        <div class="hero-grid">
+          <div>
+            <h1 class="graffiti" data-text="TE AMO DEYSI">TE AMO DEYSI</h1>
+            <p class="neon-name">Tu nombre brillando bonito, como grafiti de amor.</p>
+
+            <p class="subtitle">
+              Esta sorpresa fue hecha para que se vea elegante, intensa y tierna al mismo tiempo: con brillo neón suave, pétalos flotando, una carta especial y una galería animada de recuerdos.
+            </p>
+
+            <div class="quote">
+              “No todos los nombres iluminan una pantalla… pero <strong>Deysi</strong> sí ilumina el corazón.”
+            </div>
+
+            <div class="actions">
+              <button class="btn btn-primary" id="openLetterBtn" type="button">Abrir carta de amor</button>
+              <button class="btn btn-secondary" id="musicBtn" type="button">Activar música</button>
+            </div>
+
+            
+          </div>
+
+          <div class="photo-panel">
+            <div class="photo-frame">
+              <div class="photo-glow"></div>
+              <img class="photo-image" src="foto.jpg" alt="Foto especial" data-fallback="Tu foto principal" />
+              <div class="photo-label">Me gusta 💖</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="card section-card">
+        <h2 class="section-title">Contador de amor</h2>
+        <div class="stats-grid">
+          <div class="stat">
+            <div class="stat-value" id="days">0</div>
+            <div class="stat-label">Días</div>
+          </div>
+          <div class="stat">
+            <div class="stat-value" id="hours">0</div>
+            <div class="stat-label">Horas</div>
+          </div>
+          <div class="stat">
+            <div class="stat-value" id="minutes">0</div>
+            <div class="stat-label">Minutos</div>
+          </div>
+          <div class="stat">
+            <div class="stat-value" id="seconds">0</div>
+            <div class="stat-label">Segundos</div>
+          </div>
+        </div>
+        
+      </section>
+
+      <section class="card section-card">
+        <div class="gallery-header">
+          <div>
+            <h2 class="section-title">Galería de recuerdos</h2>
+            <p class="section-text">Cinco imágenes con animación suave, efecto flotante y carrusel automático.</p>
+          </div>
+          <p class="gallery-note">Pasa el mouse encima para pausar el movimiento.</p>
+        </div>
+
+        <div class="gallery-viewport">
+          <div class="gallery-track">
+            <article class="gallery-card">
+              <img src="foto1.jpg" alt="Recuerdo 1" data-fallback="Foto 1" />
+            </article>
+            <article class="gallery-card">
+              <img src="foto2.jpg" alt="Recuerdo 2" data-fallback="Foto 2" />
+            </article>
+            <article class="gallery-card">
+              <img src="foto3.jpg" alt="Recuerdo 3" data-fallback="Foto 3" />
+            </article>
+            <article class="gallery-card">
+              <img src="foto4.jpg" alt="Recuerdo 4" data-fallback="Foto 4" />
+            </article>
+            <article class="gallery-card">
+              <img src="foto5.jpg" alt="Recuerdo 5" data-fallback="Foto 5" />
+            </article>
+
+            <article class="gallery-card">
+              <img src="foto1.jpg" alt="Recuerdo 1 repetido" data-fallback="Foto 1" />
+            </article>
+            <article class="gallery-card">
+              <img src="foto2.jpg" alt="Recuerdo 2 repetido" data-fallback="Foto 2" />
+            </article>
+            <article class="gallery-card">
+              <img src="foto3.jpg" alt="Recuerdo 3 repetido" data-fallback="Foto 3" />
+            </article>
+            <article class="gallery-card">
+              <img src="foto4.jpg" alt="Recuerdo 4 repetido" data-fallback="Foto 4" />
+            </article>
+            <article class="gallery-card">
+              <img src="foto5.jpg" alt="Recuerdo 5 repetido" data-fallback="Foto 5" />
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="card section-card">
+        <h2 class="section-title">Carta para Deysi</h2>
+        <p class="section-text">Haz clic en el botón para abrir el sobre y mostrar la carta con efecto de escritura.</p>
+
+        <div class="letter-scene">
+          <div class="envelope" id="envelope">
+            <div class="envelope-back"></div>
+            <div class="envelope-flap"></div>
+            <div class="seal">❤</div>
+
+            <div class="letter">
+              <h2>Para Deysi, con todo mi amor</h2>
+              <div class="typewriter" id="typewriter"></div>
+              <div class="letter-sign" id="letterSign">Con amor infinito, solo para ti 💖</div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
